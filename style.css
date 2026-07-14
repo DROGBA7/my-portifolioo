@@ -1,0 +1,68 @@
+body{
+    background-color: rgb(250, 242, 232);
+    font-family: "Caveat", cursive;
+    font-size: 22px;
+}
+h1{
+    color: #1d4ecd;   
+    text-align: center;
+}
+#hero{
+    background-color: rgb(145, 144,144);
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+#hero img{
+    border-radius: 16px;
+    width: 100%;
+}
+.card{
+    background-color: rgb(145, 144, 144);
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+h3{
+    margin-top: 30px;
+}
+button{
+    background-color: #1d4ecd;
+    color: white;
+    padding:12px 20px ;
+    border:none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3ms;
+}
+button:hover{
+    background-color:#153eaa;
+}
+a{
+    color: #153eaa;
+    text-decoration: none;
+}
+a:hover{
+    color: #111827;
+}
+form{
+    margin-top: 24px;
+}
+label{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+input{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 14px;
+}
+input:focus{
+    outline: none;
+    border-color: #1d4ecd;
+    background-color: #eef4ff;
+}
